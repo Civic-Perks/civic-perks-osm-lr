@@ -1,6 +1,6 @@
-# LR — OpenStreetMap places and cities
+# Liberia — OpenStreetMap places and cities
 
-The named places and the cities of **LR** (LR), cut so
+The named places and the cities of **Liberia** (LR), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
