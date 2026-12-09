@@ -1,0 +1,64 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "LR",
+  "name": "LR"
+ },
+ "at": "2026-12-09T20:39:00Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 36200,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 13714,
+   "bytes": 899741,
+   "south": 4.3605,
+   "north": 6.9857
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 14219,
+   "bytes": 899741,
+   "south": 6.9856,
+   "north": 7.2188
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 8267,
+   "bytes": 534067,
+   "south": 7.2187,
+   "north": 8.5553
+  }
+ ],
+ "bytes": 2333549,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 15940,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 13543,
+    "bytes": 899784,
+    "south": 4.3566,
+    "north": 7.1499
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 2397,
+    "bytes": 161886,
+    "south": 7.15,
+    "north": 8.5684
+   }
+  ],
+  "bytes": 1061670
+ },
+ "repository": "civic-perks-osm-lr",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
