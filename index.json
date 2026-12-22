@@ -4,35 +4,35 @@
   "iso": "LR",
   "name": "Liberia"
  },
- "at": "2026-12-09T20:39:00Z",
+ "at": "2026-12-22T10:25:28Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 36200,
+ "count": 36205,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 13714,
-   "bytes": 899741,
+   "count": 13713,
+   "bytes": 899730,
    "south": 4.3605,
    "north": 6.9857
   },
   {
    "file": "places/part-0002.json",
    "count": 14219,
-   "bytes": 899741,
+   "bytes": 899774,
    "south": 6.9856,
    "north": 7.2188
   },
   {
    "file": "places/part-0003.json",
-   "count": 8267,
-   "bytes": 534067,
+   "count": 8273,
+   "bytes": 534497,
    "south": 7.2187,
    "north": 8.5553
   }
  ],
- "bytes": 2333549,
+ "bytes": 2334001,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -43,19 +43,28 @@
    {
     "file": "cities/part-0001.json",
     "count": 13543,
-    "bytes": 899784,
+    "bytes": 899793,
     "south": 4.3566,
     "north": 7.1499
    },
    {
     "file": "cities/part-0002.json",
     "count": 2397,
-    "bytes": 161886,
+    "bytes": 161891,
     "south": 7.15,
     "north": 8.5684
    }
   ],
-  "bytes": 1061670
+  "bytes": 1061684
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T10:25:28Z",
+  "count": 74,
+  "routes": 0,
+  "parts": 1,
+  "routeParts": 0,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-lr",
  "repositoryOf": 1,
